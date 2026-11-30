@@ -40,6 +40,8 @@ PASO 2: Evaluar dictamen técnico mediante compuerta condicional (Router)  ← H
 
 ### Captura de pantalla del flujo en la herramienta
 
+![Flujo del prototipo en Make](captura-prototipo.jpg)
+
 
 ---
 
