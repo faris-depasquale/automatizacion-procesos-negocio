@@ -8,9 +8,9 @@
 
 | Campo | Información |
 | :--- | :--- |
-| **Equipo** | [Nombre del equipo] |
+| **Equipo** | Senku |
 | **Negocio** | Panamá Tech Store (Comercio electrónico de tecnología y accesorios) |
-| **Integrantes** | Faris De Pasquale, [Nombre Compañero 2], [Nombre Compañero 3], [Nombre Compañero 4] |
+| **Integrante** | Faris De Pasquale  |
 
 ---
 
@@ -148,4 +148,5 @@ El proceso rediseñado automatiza la consulta de estado de pedidos, la validaci�
 
 ## 9. Lecciones aprendidas y trabajo futuro
 
-Lo más retador del proyecto fue coordinar los distintos componentes del proceso (modelado BPMN, automatización de flujos, atención conversacional, campaña de marketing y tablero de indicadores) para que todos mantuvieran coherencia de datos y criterios de excepción. Si tuviéramos que hacerlo de nuevo, definiríamos desde el primer día un esquema uniforme de campos y nombres de variables/estados entre todas las herramientas para evitar ajustes posteriores. En una versión 2.0 agregaríamos integración directa con pasarelas de pago y sistemas de inventario en tiempo real, alertas proactivas ante fallos de ejecución y un seguimiento continuo de métricas reales de operación.
+Lo más dificil del proyecto fue coordinar los distintos componentes del proceso (modelado BPMN, automatización de flujos, atención conversacional, campaña de marketing y tablero de indicadores) para que todos mantuvieran coherencia de datos y criterios de excepción. Si tuviéramos que hacerlo de nuevo, definiríamos desde el primer día un esquema uniforme de campos y nombres de variables/estados entre todas las herramientas para evitar ajustes posteriores. En una versión 2.0 agregaríamos integración directa con pasarelas de pago y sistemas de inventario en tiempo real, alertas proactivas ante fallos de ejecución y un seguimiento continuo de métricas reales de operación.
+Además de todo esto lo que mas se me complico fue usar GitHub ya que no tenia ni idea de como usarlo pero investigando y preguntándole a la IA siento que saque todo a flote.
