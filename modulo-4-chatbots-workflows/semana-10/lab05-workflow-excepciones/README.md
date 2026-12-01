@@ -1,4 +1,4 @@
-# Laboratorio 5 [G Workflow con manejo de excepciones
+# Laboratorio 5 — Workflow con manejo de excepciones
 
 ## Captura del flujo completo
 ![Flujo del Laboratorio 5 en Make](captura-workflow.png)
