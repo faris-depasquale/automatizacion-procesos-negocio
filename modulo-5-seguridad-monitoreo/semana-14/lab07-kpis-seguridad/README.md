@@ -12,11 +12,11 @@ Para monitorear de forma continua el desempeño extremo a extremo del flujo de p
 
 | KPI | Fórmula | Fuente de datos | Meta | Resultado Actual | Frecuencia |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Tiempo de procesamiento de pedido** | $(\text{Hora de envío} - \text{Hora de pedido})$ en horas | Google Sheets (Base de Pedidos) + Make.com | $< 2\text{ horas}$ | $1.2\text{ h}$ | Por pedido |
-| **Tasa de error en automatización** | $(\text{Ejecuciones fallidas} / \text{Total de ejecuciones}) \times 100$ | Historial de ejecuciones / Logs de Make.com | $< 1\%$ | $0.4\%$ | Semanal |
-| **Satisfacción del cliente (CSAT)** | $\text{Promedio de calificaciones post-compra (escala 1–5)}$ | Encuesta automatizada post-entrega | $> 4.0 / 5$ | $4.7 / 5$ | Mensual |
-| **Tasa de recuperación de carritos** | $(\text{Carritos recuperados con compra} / \text{Carritos abandonados}) \times 100$ | HubSpot Workflows & CRM | $> 15\%$ | $18.5\%$ | Semanal |
-| **Tasa de resolución del chatbot** | $(\text{Consultas resueltas sin escalado humano} / \text{Total sesiones}) \times 100$ | Logs de intents en Voiceflow | $> 80\%$ | $84.0\%$ | Semanal |
+| **Tiempo de procesamiento de pedido** | (Hora de envío - Hora de pedido) en horas | Google Sheets (Base de Pedidos) + Make.com | < 2 horas | 1.2 h | Por pedido |
+| **Tasa de error en automatización** | (Ejecuciones fallidas / Total de ejecuciones) × 100% | Historial de ejecuciones / Logs de Make.com | < 1% | 0.4% | Semanal |
+| **Satisfacción del cliente (CSAT)** | Promedio de calificaciones post-compra (escala 1–5) | Encuesta automatizada post-entrega | > 4.0 / 5 | 4.7 / 5 | Mensual |
+| **Tasa de recuperación de carritos** | (Carritos recuperados con compra / Carritos abandonados) × 100% | HubSpot Workflows & CRM | > 15% | 18.5% | Semanal |
+| **Tasa de resolución del chatbot** | (Consultas resueltas sin escalado humano / Total sesiones) × 100% | Logs de intents en Voiceflow | > 80% | 84.0% | Semanal |
 
 ---
 
