@@ -1,6 +1,6 @@
 # Entrega Final — Proyecto Integrador INF 320
 **"Automatización de un Proceso de Negocio de Comercio Electrónico"**  
-**INF 320 · Semestre 2026-2 · Semana 15 · 35% del proyecto**
+
 
 ---
 
