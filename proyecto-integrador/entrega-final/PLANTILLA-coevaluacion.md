@@ -1,17 +1,9 @@
-# Formulario de Coevaluación de Pares
-**INF 320 Automatización de Procesos de Negocios · Proyecto Integrador · Semana 15**
-
-> **Instrucciones:** Completa este formulario individualmente. Evalúa a tus **COMPAÑEROS** de equipo (no a ti mismo). Uno por integrante.
-
----
-
-## Datos del evaluador
 
 | Campo | Información |
 | :--- | :--- |
 | **Tu nombre completo** | Faris De Pasquale |
-| **Tu cédula** | [Tu cédula] |
-| **Nombre del equipo** | [Nombre del equipo] |
+| **Tu cédula** | 8-1029-65 |
+| **Nombre del equipo** | Panamá Tech Store (Individual) |
 
 ---
 
@@ -24,74 +16,20 @@
 
 ---
 
-## Evaluación de Compañero 1
-**Nombre:** [Nombre Compañero 1]
-
-| Criterio | Puntuación (1-5) |
-| :--- | :--- |
-| Cumplió las tareas asignadas dentro de los plazos acordados por el equipo | [1-5] |
-| Calidad del aporte técnico (automatización, BPMN, chatbot, documentación) | [1-5] |
-| Disponibilidad y comunicación con el equipo (respondía, asistía a reuniones) | [1-5] |
-| Actitud colaborativa (ayudaba a otros, no bloqueaba el avance) | [1-5] |
-| **Puntuación total (sobre 20)** | **[Suma / 20]** |
-
-**Observaciones (máximo 2 oraciones — sé concreto y constructivo):**  
-[Escribe aquí hasta 2 oraciones concretas y constructivas sobre Compañero 1]
-
----
-
-## Evaluación de Compañero 2
-**Nombre:** [Nombre Compañero 2]
-
-| Criterio | Puntuación (1-5) |
-| :--- | :--- |
-| Cumplió las tareas asignadas dentro de los plazos acordados por el equipo | [1-5] |
-| Calidad del aporte técnico (automatización, BPMN, chatbot, documentación) | [1-5] |
-| Disponibilidad y comunicación con el equipo (respondía, asistía a reuniones) | [1-5] |
-| Actitud colaborativa (ayudaba a otros, no bloqueaba el avance) | [1-5] |
-| **Puntuación total (sobre 20)** | **[Suma / 20]** |
-
-**Observaciones (máximo 2 oraciones — sé concreto y constructivo):**  
-[Escribe aquí hasta 2 oraciones concretas y constructivas sobre Compañero 2]
-
----
-
-## Evaluación de Compañero 3
-**Nombre:** [Nombre Compañero 3]
-
-| Criterio | Puntuación (1-5) |
-| :--- | :--- |
-| Cumplió las tareas asignadas dentro de los plazos acordados por el equipo | [1-5] |
-| Calidad del aporte técnico (automatización, BPMN, chatbot, documentación) | [1-5] |
-| Disponibilidad y comunicación con el equipo (respondía, asistía a reuniones) | [1-5] |
-| Actitud colaborativa (ayudaba a otros, no bloqueaba el avance) | [1-5] |
-| **Puntuación total (sobre 20)** | **[Suma / 20]** |
-
-**Observaciones (máximo 2 oraciones — sé concreto y constructivo):**  
-[Escribe aquí hasta 2 oraciones concretas y constructivas sobre Compañero 3]
-
----
-
-## Evaluación de Compañero 4 (si el equipo es de 5)
-**Nombre:** [Nombre Compañero 4]
-
-| Criterio | Puntuación (1-5) |
-| :--- | :--- |
-| Cumplió las tareas asignadas dentro de los plazos acordados por el equipo | [1-5] |
-| Calidad del aporte técnico (automatización, BPMN, chatbot, documentación) | [1-5] |
-| Disponibilidad y comunicación con el equipo (respondía, asistía a reuniones) | [1-5] |
-| Actitud colaborativa (ayudaba a otros, no bloqueaba el avance) | [1-5] |
-| **Puntuación total (sobre 20)** | **[Suma / 20]** |
-
-**Observaciones (máximo 2 oraciones — sé concreto y constructivo):**  
-[Escribe aquí hasta 2 oraciones concretas y constructivas sobre Compañero 4]
+## Evaluación de Compañeros
+No aplica — no hay compañeros adicionales asignados en este proyecto integrador para evaluar (conforme a la instrucción de evaluar únicamente a compañeros y no a uno mismo).
 
 ---
 
 ## Reflexión del equipo
 
 **¿El equipo tuvo alguna dificultad significativa de colaboración durante el semestre? ¿Cómo la resolvieron?**  
-[Tu respuesta — máximo 3 oraciones]
+El desarrollo se realizó de manera individual, por lo que el principal reto fue organizar los tiempos de cada laboratorio, diagrama BPMN, automatización, chatbot, campaña de marketing, tablero de KPIs y documentación en el repositorio. Se resolvió manteniendo un cronograma constante por módulos y verificando cada entrega antes de subirla a la rama principal.
 
 **¿Hay algo importante que el docente deba conocer sobre la dinámica del equipo?**  
-[Opcional]
+Entrega individual del caso Panamá Tech Store con toda la documentación y evidencias organizadas en el repositorio.
+EOF
+
+git add "$FINAL_DIR/PLANTILLA-coevaluacion.md"
+git commit -m "Completar plantilla de coevaluacion del proyecto integrador"
+git push origin main
